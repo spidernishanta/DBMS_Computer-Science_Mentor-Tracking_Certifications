@@ -1,0 +1,13 @@
+Customer (customer_ID, firstName, lastName, email, phoneNo)
+
+Address (address_ID, customer_ID, address_line, city, state, pincode, address_type)
+
+Category (category_ID, category_name, parent_category_ID)
+
+Product (product_ID, product_name, category_ID, price, stock_quantity, description)
+
+Orders (order_ID, customer_ID, order_date, status, total_amount)
+
+Order_Item (order_item_ID, order_ID, product_ID, quantity, unit_price)
+
+Payment (payment_ID, order_ID, payment_date, amount, payment_method, payment_status)
